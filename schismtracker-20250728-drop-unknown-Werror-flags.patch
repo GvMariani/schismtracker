@@ -1,0 +1,18 @@
+diff -rupN schismtracker-20250728.old/configure.ac schismtracker-20250728/configure.ac
+--- schismtracker-20250728.old/configure.ac	2025-07-28 16:39:03.000000000 +0200
++++ schismtracker-20250728/configure.ac	2025-08-11 16:20:59.201376657 +0200
+@@ -1060,12 +1060,12 @@ dnl GCC by default does not error for me
+ dnl before GCC 14. Enforce C99 function and variable declarations.
+ SCHISM_CHECK_COMPILE_FLAG([-Werror=implicit-int])
+ SCHISM_CHECK_COMPILE_FLAG([-Werror=implicit-function-declaration])
+-SCHISM_CHECK_COMPILE_FLAG([-Werror=old-style-declaration])
++#SCHISM_CHECK_COMPILE_FLAG([-Werror=old-style-declaration])
+ SCHISM_CHECK_COMPILE_FLAG([-Werror=old-style-definition])
+ 
+ dnl Error for misc. undefined behavior.
+ SCHISM_CHECK_COMPILE_FLAG([-Werror=write-strings])
+-SCHISM_CHECK_COMPILE_FLAG([-Werror=restrict])
++#SCHISM_CHECK_COMPILE_FLAG([-Werror=restrict])
+ SCHISM_CHECK_COMPILE_FLAG([-Werror=overlength-strings])
+ 
+ dnl disable this for now, clang's implementation is incorrect  --paper
