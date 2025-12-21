@@ -7,6 +7,11 @@ Group:	Sound
 Url:	https://schismtracker.org
 Source0:	https://github.com/schismtracker/schismtracker/releases/download/%{version}/%{name}-%{version}.source.tar.gz
 Patch0:	schismtracker-20250728-drop-unknown-Werror-flags.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:desktop-file-utils
 BuildRequires:perl-open
 BuildRequires:	pkgconfig(alsa)
