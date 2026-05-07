@@ -1,7 +1,7 @@
-diff -rupN schismtracker-20250728.old/configure.ac schismtracker-20250728/configure.ac
---- schismtracker-20250728.old/configure.ac	2025-07-28 16:39:03.000000000 +0200
-+++ schismtracker-20250728/configure.ac	2025-08-11 16:20:59.201376657 +0200
-@@ -1060,12 +1060,12 @@ dnl GCC by default does not error for me
+diff -rupN schismtracker-20251014.old/configure.ac schismtracker-20251014/configure.ac
+--- schismtracker-20251014.old/configure.ac	2025-10-14 23:23:11.000000000 +0200
++++ schismtracker-20251014/configure.ac	2026-05-05 19:24:31.702099955 +0200
+@@ -994,12 +994,12 @@ dnl GCC by default does not error for me
  dnl before GCC 14. Enforce C99 function and variable declarations.
  SCHISM_CHECK_COMPILE_FLAG([-Werror=implicit-int])
  SCHISM_CHECK_COMPILE_FLAG([-Werror=implicit-function-declaration])

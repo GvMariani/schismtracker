@@ -1,33 +1,33 @@
 Summary:	Music editor, Impulse Tracker clone
 Name:	schismtracker
-Version:	20250728
+Version:	20251014
 Release:	1
 License:	GPLv2+
 Group:	Sound
 Url:	https://schismtracker.org
 Source0:	https://github.com/schismtracker/schismtracker/releases/download/%{version}/%{name}-%{version}.source.tar.gz
-Patch0:	schismtracker-20250728-drop-unknown-Werror-flags.patch
-BuildRequires:	autoconf
-BuildRequires:	automake
-BuildRequires:	libtool-base
-BuildRequires:	slibtool
-BuildRequires:	make
-BuildRequires:desktop-file-utils
-BuildRequires:perl-open
-BuildRequires:	pkgconfig(alsa)
-BuildRequires:	pkgconfig(jack)
-BuildRequires:	pkgconfig(flac)
-BuildRequires:	pkgconfig(libavcodec)
-BuildRequires:	pkgconfig(libavformat)
-BuildRequires:	pkgconfig(libavutil)
-BuildRequires:	pkgconfig(libutf8proc)
-BuildRequires:	pkgconfig(sdl)
-BuildRequires:	pkgconfig(sdl2)
-BuildRequires:	pkgconfig(sdl3)
-BuildRequires:	pkgconfig(x11)
-BuildRequires:	pkgconfig(xext)
-BuildRequires:	pkgconfig(xfixes)
-BuildRequires:	pkgconfig(xv)
+Patch0:	schismtracker-20251014-drop-unknown-Werror-flags.patch
+BuildRequires:		autoconf
+BuildRequires:		automake
+BuildRequires:		desktop-file-utils
+BuildRequires:		libtool-base
+BuildRequires:		make
+BuildRequires:		perl-open
+BuildRequires:		slibtool
+BuildRequires:		pkgconfig(alsa)
+BuildRequires:		pkgconfig(jack)
+BuildRequires:		pkgconfig(flac)
+BuildRequires:		pkgconfig(libavcodec)
+BuildRequires:		pkgconfig(libavformat)
+BuildRequires:		pkgconfig(libavutil)
+BuildRequires:		pkgconfig(libutf8proc)
+BuildRequires:		pkgconfig(sdl)
+BuildRequires:		pkgconfig(sdl2)
+BuildRequires:		pkgconfig(sdl3)
+BuildRequires:		pkgconfig(x11)
+BuildRequires:		pkgconfig(xext)
+BuildRequires:		pkgconfig(xfixes)
+BuildRequires:		pkgconfig(xv)
 
 %description
 Schism Tracker is a free reimplementation of Impulse Tracker, a program used
@@ -67,7 +67,7 @@ autoreconf -vfi
 
 # Rename provided icon...
 mv %{buildroot}%{_datadir}/pixmaps/schism-icon-128.png %{buildroot}%{_datadir}/pixmaps/%{name}.png
-# ... and install more
+# ... and install more sizes
 for size in 16 22 24 32 36 48 64 72 96 128 192; do
     install -D -m 0644 icons/schism-icon-$size.png %{buildroot}%{_datadir}/icons/hicolor/${size}x${size}/apps/%{name}.png
 done
