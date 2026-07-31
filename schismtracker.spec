@@ -1,12 +1,12 @@
 Summary:	Music editor, Impulse Tracker clone
 Name:	schismtracker
-Version:	20251014
+Version:	20260524
 Release:	1
 License:	GPLv2+
 Group:	Sound
 Url:	https://schismtracker.org
 Source0:	https://github.com/schismtracker/schismtracker/releases/download/%{version}/%{name}-%{version}.source.tar.gz
-Patch0:	schismtracker-20251014-drop-unknown-Werror-flags.patch
+# dropped (no longer applies): Patch0:	schismtracker-20260524-drop-unknown-Werror-flags.patch
 BuildRequires:		autoconf
 BuildRequires:		automake
 BuildRequires:		desktop-file-utils
